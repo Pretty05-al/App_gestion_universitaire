@@ -6,3 +6,5 @@
 *.log
 .env
 application-local.properties
+data/
+*.mv.db
